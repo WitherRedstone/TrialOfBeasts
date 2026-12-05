@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "trial_of_beasts:item/trial_tablet"
+  }
+}

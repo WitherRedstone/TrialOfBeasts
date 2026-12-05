@@ -1,0 +1,317 @@
+{
+  "title": "万兽试炼 · 选择对手",
+  "subtitle": "选择你的对手",
+  "reroll_cost": 2,
+  "arena_radius": 14,
+  "choices": [
+    {
+      "id": "pumpkin_baron",
+      "name": "南瓜伯爵",
+      "tier": "epic",
+      "description": "南瓜田里的旧贵族",
+      "note": "南瓜头不会掉落",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "texture",
+        "texture": "trial_of_beasts:textures/gui/portraits/pumpkin_baron.png",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:zombie",
+          "count": 3,
+          "name": "南瓜侍从",
+          "attributes": {
+            "max_health": 24.0,
+            "attack_damage": 5.0,
+            "movement_speed": 0.24,
+            "armor": 2.0
+          },
+          "equipment": {
+            "head": "minecraft:carved_pumpkin",
+            "mainhand": "minecraft:iron_sword"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_beef",
+          "count": 4
+        },
+        {
+          "coins": 2
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:golden_apple",
+          "count": 2
+        },
+        {
+          "coins": 15
+        },
+        {
+          "xp": 25
+        }
+      ]
+    },
+    {
+      "id": "phantom_mimic",
+      "name": "潜影拟态者",
+      "tier": "rare",
+      "description": "从屋顶俯冲的影子",
+      "note": "它会一直盯着你",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:phantom",
+        "scale": 1.1
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:phantom",
+          "count": 2,
+          "name": "拟态之翼",
+          "attributes": {
+            "max_health": 30.0,
+            "attack_damage": 6.0,
+            "movement_speed": 0.32,
+            "armor": 4.0,
+            "follow_range": 48.0
+          },
+          "effects": [
+            {
+              "effect": "minecraft:speed",
+              "duration": 999999,
+              "amplifier": 0
+            }
+          ]
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_chicken",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:phantom_membrane",
+          "count": 3
+        },
+        {
+          "coins": 15
+        },
+        {
+          "xp": 30
+        }
+      ]
+    },
+    {
+      "id": "nameless",
+      "name": "无名者",
+      "tier": "legendary",
+      "description": "没有名字的守门人",
+      "note": "后援从数量提升至2",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:wither_skeleton",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:wither_skeleton",
+          "count": 2,
+          "name": "无名守卫",
+          "attributes": {
+            "max_health": 40.0,
+            "attack_damage": 7.0,
+            "movement_speed": 0.26,
+            "armor": 6.0
+          },
+          "equipment": {
+            "head": "minecraft:iron_helmet",
+            "chest": "minecraft:iron_chestplate",
+            "mainhand": "minecraft:stone_axe"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:bread",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:diamond",
+          "count": 1
+        },
+        {
+          "coins": 15
+        },
+        {
+          "xp": 35
+        }
+      ]
+    },
+    {
+      "id": "husk_legion",
+      "name": "沙丘军团",
+      "tier": "rare",
+      "description": "被太阳遗忘的步兵",
+      "note": "护甲很厚，但动作不快",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:husk",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:husk",
+          "count": 3,
+          "name": "沙丘老兵",
+          "attributes": {
+            "max_health": 30.0,
+            "attack_damage": 5.0,
+            "movement_speed": 0.23,
+            "armor": 6.0,
+            "follow_range": 32.0
+          },
+          "equipment": {
+            "head": "minecraft:iron_helmet",
+            "chest": "minecraft:chainmail_chestplate",
+            "mainhand": "minecraft:iron_sword"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_mutton",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "coins": 14
+        },
+        {
+          "xp": 22
+        }
+      ]
+    },
+    {
+      "id": "bogged_patrol",
+      "name": "沼泽巡猎者",
+      "tier": "uncommon",
+      "description": "从迷雾里射出的毒箭",
+      "note": "别让它们拉开距离",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:bogged",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:bogged",
+          "count": 2,
+          "name": "巡猎者",
+          "attributes": {
+            "max_health": 24.0,
+            "attack_damage": 4.0,
+            "movement_speed": 0.24,
+            "armor": 2.0,
+            "follow_range": 36.0
+          },
+          "effects": [
+            {
+              "effect": "minecraft:speed",
+              "duration": 999999,
+              "amplifier": 0
+            }
+          ],
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:bread",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:bone",
+          "count": 6
+        },
+        {
+          "coins": 12
+        },
+        {
+          "xp": 18
+        }
+      ]
+    },
+    {
+      "id": "silverfish_nest",
+      "name": "巢穴幼虫",
+      "tier": "common",
+      "description": "石缝里涌出的银潮",
+      "note": "数量很多，小心被围住",
+      "weight": 10,
+      "min_round": 1,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:silverfish",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:silverfish",
+          "count": 6,
+          "name": "巢穴幼虫",
+          "attributes": {
+            "max_health": 12.0,
+            "attack_damage": 2.0,
+            "movement_speed": 0.32,
+            "follow_range": 28.0
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:apple",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:iron_nugget",
+          "count": 8
+        },
+        {
+          "coins": 10
+        },
+        {
+          "xp": 15
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "title": "万兽试炼 · 精英挑战",
+  "subtitle": "更硬的骨头，更厚的奖励",
+  "reroll_cost": 4,
+  "arena_radius": 16,
+  "choices": [
+    {
+      "id": "ravager_alpha",
+      "name": "劫掠兽首领",
+      "tier": "legendary",
+      "description": "冲撞会把地形撞碎",
+      "note": "别站在它正前方",
+      "weight": 8,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:ravager",
+        "scale": 1.05
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:ravager",
+          "count": 1,
+          "name": "首领",
+          "attributes": {
+            "max_health": 120.0,
+            "attack_damage": 12.0,
+            "movement_speed": 0.28,
+            "armor": 8.0,
+            "knockback_resistance": 0.8
+          }
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 4
+        },
+        {
+          "coins": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:emerald",
+          "count": 8
+        },
+        {
+          "coins": 35
+        },
+        {
+          "xp": 60
+        }
+      ]
+    },
+    {
+      "id": "evoker_cabal",
+      "name": "唤魔者秘会",
+      "tier": "epic",
+      "description": "尖牙与飞 vex 的舞会",
+      "note": "优先处理唤魔者",
+      "weight": 10,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:evoker",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:evoker",
+          "count": 1,
+          "name": "秘会主祭",
+          "attributes": {
+            "max_health": 50.0,
+            "attack_damage": 6.0,
+            "movement_speed": 0.3
+          }
+        },
+        {
+          "entity": "minecraft:vindicator",
+          "count": 2,
+          "name": "秘会打手",
+          "attributes": {
+            "max_health": 30.0,
+            "attack_damage": 8.0,
+            "movement_speed": 0.3
+          },
+          "equipment": {
+            "mainhand": "minecraft:iron_axe"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:golden_apple",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "coins": 30
+        },
+        {
+          "xp": 55
+        }
+      ]
+    },
+    {
+      "id": "brute_guard",
+      "name": "蛮兵卫队",
+      "tier": "rare",
+      "description": "金甲与巨斧",
+      "note": "它们不会后退",
+      "weight": 12,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:piglin_brute",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:piglin_brute",
+          "count": 3,
+          "name": "蛮兵",
+          "attributes": {
+            "max_health": 45.0,
+            "attack_damage": 9.0,
+            "movement_speed": 0.3,
+            "armor": 6.0
+          },
+          "equipment": {
+            "head": "minecraft:golden_helmet",
+            "mainhand": "minecraft:golden_axe"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_porkchop",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 6
+        },
+        {
+          "coins": 25
+        },
+        {
+          "xp": 40
+        }
+      ]
+    },
+    {
+      "id": "witch_coven",
+      "name": "沼泽女巫会",
+      "tier": "rare",
+      "description": "药水与尖笑的二重奏",
+      "note": "先逼她们离开治疗范围",
+      "weight": 10,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:witch",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:witch",
+          "count": 2,
+          "name": "沼泽女巫",
+          "attributes": {
+            "max_health": 32.0,
+            "attack_damage": 4.0,
+            "movement_speed": 0.25,
+            "armor": 2.0,
+            "follow_range": 40.0
+          },
+          "effects": [
+            {
+              "effect": "minecraft:speed",
+              "duration": 999999,
+              "amplifier": 0
+            }
+          ],
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:golden_carrot",
+          "count": 3
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 4
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 6
+        },
+        {
+          "coins": 30
+        },
+        {
+          "xp": 40
+        }
+      ]
+    },
+    {
+      "id": "vindicator_executioner",
+      "name": "处刑官",
+      "tier": "epic",
+      "description": "铁斧落下的声音很轻",
+      "note": "别被逼进角落",
+      "weight": 8,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:vindicator",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:vindicator",
+          "count": 2,
+          "name": "处刑官",
+          "attributes": {
+            "max_health": 40.0,
+            "attack_damage": 9.0,
+            "movement_speed": 0.27,
+            "armor": 4.0,
+            "follow_range": 36.0
+          },
+          "equipment": {
+            "head": "minecraft:iron_helmet",
+            "mainhand": "minecraft:iron_axe"
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_beef",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:emerald",
+          "count": 6
+        },
+        {
+          "coins": 30
+        },
+        {
+          "xp": 40
+        }
+      ]
+    },
+    {
+      "id": "blaze_tribunal",
+      "name": "烈焰审判庭",
+      "tier": "legendary",
+      "description": "悬在头顶的火球",
+      "note": "抬头，然后放箭",
+      "weight": 8,
+      "min_round": 2,
+      "portrait": {
+        "type": "entity",
+        "entity": "minecraft:blaze",
+        "scale": 1.0
+      },
+      "mobs": [
+        {
+          "entity": "minecraft:blaze",
+          "count": 2,
+          "name": "烈焰审判者",
+          "attributes": {
+            "max_health": 30.0,
+            "attack_damage": 6.0,
+            "movement_speed": 0.23,
+            "armor": 4.0,
+            "follow_range": 48.0
+          },
+          "drop_chance": 0.0
+        }
+      ],
+      "supplies": [
+        {
+          "item": "minecraft:cooked_porkchop",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:blaze_rod",
+          "count": 4
+        },
+        {
+          "coins": 35
+        },
+        {
+          "xp": 45
+        }
+      ]
+    }
+  ]
+}
